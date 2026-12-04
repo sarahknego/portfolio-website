@@ -21,8 +21,6 @@ export async function generateMetadata({ params }) {
       // Convert the result to a promise
       .toPromise();
   
-      function toTitleCase(str) { return str.replace(/\b\w/g, (char) => char.toUpperCase()); }
-
       if (!projectData) {
         return {
           title: "Project | Sarah Knego",
@@ -30,7 +28,7 @@ export async function generateMetadata({ params }) {
       }
   
       return {
-        title: `${toTitleCase(projectData?.data?.projectName)} | Sarah Knego`,
+        title: `${projectData?.data?.projectName} | Sarah Knego`
       }
   }
 
