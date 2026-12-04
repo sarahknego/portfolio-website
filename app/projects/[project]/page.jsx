@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
       }
   }
 
-export async function getStaticParams() {
+export async function generateStaticParams() {
     const data = await builder.getAll("project")
     return (
         data.map((project) => {
